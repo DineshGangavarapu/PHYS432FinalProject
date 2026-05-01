@@ -1,0 +1,167 @@
+G4BL_DIR=/Applications/G4beamline-3.08.app/Contents
+LD_LIBRARY_PATH='/Applications/G4beamline-3.08.app/Contents/lib:'
+G4LEDATA=/Users/rhillman/Geant4Data/G4EMLOW8.0
+G4ENSDFSTATEDATA=/Users/rhillman/Geant4Data/G4ENSDFSTATE2.3
+G4PARTICLEXSDATA=/Users/rhillman/Geant4Data/G4PARTICLEXS4.0
+G4LEVELGAMMADATA=/Users/rhillman/Geant4Data/PhotonEvaporation5.7
+G4RADIOACTIVEDATA=/Users/rhillman/Geant4Data/RadioactiveDecay5.6
+G4beamline Process ID 51696
+
+*************************************************************
+ g4beamline version: 3.08                        (Oct  8 2022)
+                      Copyright : Tom Roberts, Muons, Inc.
+                        License : Gnu Public License
+                            WWW : http://g4beamline.muonsinc.com
+
+          ################################
+          !!! G4Backtrace is activated !!!
+          ################################
+
+
+**************************************************************
+ Geant4 version Name: geant4-11-00-patch-02 [MT]   (25-May-2022)
+                       Copyright : Geant4 Collaboration
+                      References : NIM A 506 (2003), 250-303
+                                 : IEEE-TNS 53 (2006), 270-278
+                                 : NIM A 835 (2016), 186-225
+                             WWW : http://geant4.org/
+**************************************************************
+
+geometry                   nPoints=100 printGeometry=0 visual=0
+                           tolerance=0.002
+G4PhysListFactory::GetReferencePhysList <QGSP_BERT>  EMoption= 0
+<<< Geant4 Physics List simulation engine: QGSP_BERT
+
+
+physics      QGSP_BERT     disable= inactivate= deactivate= doStochastics=1
+                           fluct=1 minRangeCut=1 list=0 gammaToMuPair=0
+                           spinTracking=0 synchrotronRadiation=0
+                           synchrotronRadiationMuon=0 maxTime=1e+06
+param        meanP         5.0
+reference                  particle=e- beamX=0 beamY=0 beamZ=0 beamT=0
+                           rotation= referenceMomentum=5 beamXp=0 beamYp=0
+                           meanMomentum=5 meanXp=0 meanYp=0 tuneZ=-3.7e+21
+                           tuneMomentum=-3.7e+21 tolerance=0.001 noEfield=0
+                           noBfield=0 noEloss=0 P=5
+beam    GAUSSIAN particle=e- nEvents=1 firstEvent=-1 lastEvent=2147483647 beamX=0.0 beamY=0.0 beamZ=0.0 maxR=1000000.0 
+		meanMomentum=5.0 weight=1.000000 
+		sigmaX=0.0 sigmaY=0.0 sigmaZ=0.0 sigmaXp=0.00000 sigmaYp=0.00000 
+		sigmaP=0.0 sigmaT=0.000 meanXp=0.00000 meanYp=0.00000 meanT=0.000 
+trace                      nTrace=0 format=asciiTrace oneNTuple=0
+                           primaryOnly=0 traceTune=1
+                           filename=electron_track.txt file=electron_track.txt
+                           require= coordinates=Centerline
+pillbox      RF            maxGradient=15 color=0.722,0.451,0.204 frequency=1
+                           innerLength=150 innerRadius=114.7 pipeThick=3
+                           wallThick=3 irisRadius=20 collarRadialThick=10
+                           collarThick=10 win1Thick=0 win1OuterRadius=50
+                           win2Thick=0 winMat=Be phaseAcc=0 skinDepth=0.002
+                           timingTolerance=0.001 maxStep=1
+                           cavityMaterial=Vacuum timeOffset=-4.7e+21
+                           timeIncrement=0 fieldMapFile= kill=1
+place   RF      copies=1 x=0.0 y=0.0 z=200.0 
+place   RF      copies=1 x=0.0 y=0.0 z=400.0 
+place   RF      copies=1 x=0.0 y=0.0 z=600.0 
+place   RF      copies=1 x=0.0 y=0.0 z=800.0 
+place   RF      copies=1 x=0.0 y=0.0 z=1000.0 
+
+World size (before incrementing by 201.357 mm): 235.4 H  235.4 W  2170.0 L
+
+PARAMETERS:
+            Zcl=1085
+     deltaChord=3.0
+deltaIntersection=0.1
+   deltaOneStep=0.01
+         epsMax=0.05
+         epsMin=2.5e-7
+ eventTimeLimit=30
+    fieldVoxels=200,200,200
+      histoFile=g4beamline
+    histoUpdate=0
+        maxStep=100.0
+          meanP=5.0
+        minStep=0.01
+ steppingFormat=N GLOBAL CL KE STEP VOL PROCESS
+steppingVerbose=0
+         viewer=none
+ wallClockLimit=-1
+  worldMaterial=Vacuum
+     zTolerance=2.0
+Checking overlaps for volume RFPipe:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsHalf:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFTimingVol:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RF:0 (G4Tubs) ... OK! 
+BLCMDpillbox::construct RF parent= relZ=200.0 globZ=200.0
+	zmin=122.0 zmax=278.0
+Checking overlaps for volume RFPipe:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsHalf:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFTimingVol:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RF:0 (G4Tubs) ... OK! 
+BLCMDpillbox::construct RF parent= relZ=400.0 globZ=400.0
+	zmin=322.0 zmax=478.0
+Checking overlaps for volume RFPipe:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsHalf:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFTimingVol:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RF:0 (G4Tubs) ... OK! 
+BLCMDpillbox::construct RF parent= relZ=600.0 globZ=600.0
+	zmin=522.0 zmax=678.0
+Checking overlaps for volume RFPipe:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsHalf:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFTimingVol:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RF:0 (G4Tubs) ... OK! 
+BLCMDpillbox::construct RF parent= relZ=800.0 globZ=800.0
+	zmin=722.0 zmax=878.0
+Checking overlaps for volume RFPipe:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsWall:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFUsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsCollar:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFDsHalf:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RFTimingVol:0 (G4Tubs) ... OK! 
+Checking overlaps for volume RF:0 (G4Tubs) ... OK! 
+BLCMDpillbox::construct RF parent= relZ=1000.0 globZ=1000.0
+	zmin=922.0 zmax=1078.0
+### Adding tracking cuts for neutron  TimeCut(ns)= 10000  KinEnergyCut(MeV)= 0
+
+Geometry test nPoints=100 tolerance=0.002 mm:
+Testing geometry for children of group 'World':
+Total geometry errors = 0  0 seconds
+
+================= Prepare Tune Particle(s) ===========
+================= Begin Tune Particle(s) =============
+fieldVoxels: nx=2 ny=2 nz=5, 20 voxels, 5 fields
+fieldVoxels: max field count is 1 fields, # voxels >5: 0, >10: 0, >20: 0
+pillbox RF: Time OK  timeOffset=0.9204 ns, incremented to 0.9204 ns
+pillbox RF: Time OK  timeOffset=1.5906 ns, incremented to 1.5906 ns
+pillbox RF: Time OK  timeOffset=2.2608 ns, incremented to 2.2608 ns
+pillbox RF: Time OK  timeOffset=2.9310 ns, incremented to 2.9310 ns
+pillbox RF: Time OK  timeOffset=3.6012 ns, incremented to 3.6012 ns
+Run complete  1 Events  0 seconds
+================== Begin Reference Particle(s) ===============
+Run complete  1 Events  0 seconds
+================== Prepare Tracking Beam ==================
+Stochastic processes are enabled.
+================== Begin Tracking Beam ===============
+Event 1 Completed  1 events  realTime=1 sec  1.0 ev/sec
+Run complete  1 Events  0 seconds
+NTuple TuneParticle         871 entries
+NTuple ReferenceParticle      871 entries
+
+Exceptions: 0 Fatal, 0 Events Aborted, 0 Stuck Tracks (stopped), 0 Warnings
+g4beamline: simulation complete

@@ -1,0 +1,38 @@
+physics QGSP_BERT
+
+param meanP=5.0
+
+reference particle=e- referenceMomentum=$meanP beamZ=0.0
+beam gaussian particle=e- \
+	z=0.0 \
+	nEvents=1 \
+	meanMomentum=$meanP \
+    sigmaX=0.0 \
+	sigmaY=0.0 \
+	sigmaXp=0.0 \
+	sigmaYp=0.0
+trace format=ascii filename=electron_track.txt
+
+pillbox RF \
+	maxGradient=15.0 \ 
+	frequency=1.0 \ 
+	phaseAcc=0.0 \ 
+	skinDepth=0.002 \
+	innerRadius=114.7 \ 
+	innerLength=150.0 \ 
+	irisRadius=20.0 \ 
+	pipeThick=3.0 \ 
+	wallThick=3.0 \ 
+	collarThick=10.0 \ 
+	collarRadialThick=10.0 \
+	win1Thick=0.0 \ 
+	win2Thick=0.0 \
+	cavityMaterial=Vacuum \ 
+	maxStep=1.0 \ 
+	kill=1 \
+	color=0.722,0.451,0.204
+place RF z=200
+place RF z=400
+place RF z=600
+place RF z=800
+place RF z=1000
