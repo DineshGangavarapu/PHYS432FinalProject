@@ -31,8 +31,5 @@ pillbox RF \
 	maxStep=1.0 \ 
 	kill=1 \
 	color=0.722,0.451,0.204
-place RF z=200
-place RF z=400
-place RF z=600
-place RF z=800
-place RF z=1000
+
+place RF copies=5
